@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>captcha form</title>
+</head>
+<body>
+    <h2>Student registration form</h2>
+    <h3>captcha form</h3>
+    <form>
+        <fieldset>
+            <legend>personal information:</legend>
+            <br>
+        <label for="captcha">enter captcha:</label>
+        <input type="text" id="captcha" placeholder="Enter captcha......." name="captcha">
+        <br>
+        <br>
+        <label for="un">user Name:</label>
+        <input type="text" placeholder="Enter name..." id="un" name="user name">
+        <br>
+        <br>
+        <label>e-mail</label>
+        <input type="email:" name="email">
+        <br>
+        <br>
+        <label>Password: <span style="color: brown;">*</span></label>
+        <input type="password">
+        <br>
+        <br>
+        <label>mobile:</label>
+        <input type="tel">
+        <br>
+        <br>
+        <label>Age  :</label>
+        <input type="number" min="20" max="150">
+        <br>
+        <br>
+        <label>Date of Birth:</label>
+        <input type="date">
+        <br>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>local information:</legend>
+        <label>Date of Birth with time:</label>
+        <input type="datetime-local">
+        <br>
+        <br>
+        <label>profile url:</label>
+        <input type="url">
+        <br>
+        <br>
+        <label>other:</label>
+        <input type="color">
+        <br>
+        <br>
+        <label>upload pan card:</label>
+        <input type="file" accept=".pdf">
+        <br>
+        <br>
+        <label>Rating::</label>
+        <input type="range">
+        <br>
+        <br>
+         <label>Rate out of 5:</label>
+        <input type="range" name="HTML Rating" min="1" max="5" value="0">
+        <br>
+        <br>
+        <label><input type="checkbox" name="option 1"value="cash"> cash</label>
+         <label><input type="checkbox" name="option 2" value="upi"> upi</label>
+         <label><input type="checkbox" name="option 3" value="razor pay">razorpay</label>
+
+        <input type="checkbox"> cash
+        <br>
+        <br>
+        <label>Gender:</label>
+        <label><input type="radio" name="option 1" value="male">male</label>
+         <label><input type="radio" name="option 1" value="female">female</label>
+         <br>
+         <br>
+          <label>you allowed:</label>
+          <input type="hidden">
+          <br>
+          <br>
+          <label for="tech">select the tech stack:</label>
+          <select name="tech" id="tech" multiple>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="JS">JS</option>
+          </select>
+          <br>
+          </fieldset>
+          <br>
+          <fieldset>
+            <legend>comments</legend>
+          <br>
+          <label for="comments">comments:</label>
+          <textarea id="comments" rows="5" cols="40" name="comments" placeholder="enter the comments">
+            Enter comments.....
+          </textarea>
+          <br>
+          <br>
+          <input type="text">
+          <br>
+          <br>
+        <input type="submit"> &nbsp; &nbsp; &nbsp; &nbsp;
+        <button type="reset">cancel</button>
+        </fieldset>
+    </form>
+    
+</body>
+</html>
